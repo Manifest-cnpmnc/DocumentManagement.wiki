@@ -3,8 +3,8 @@
 **Project:** Document Management System (The Archive)  
 **Sprint:** Sprint 2  
 **Duration:** 3 hours (Planning, Execution & Review)  
-**Date:** Week 2, April 22-24, 2026  
-**Status:** 🔄 In Planning
+**Date:** Week 1, April 11, 2026  
+**Status:** Completed
 
 ---
 
