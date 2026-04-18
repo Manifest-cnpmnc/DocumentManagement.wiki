@@ -1,6 +1,4 @@
-# SPECIFICATION TÀI LIỆU YÊU CẦU (SRS)
-
-## HỆ THỐNG QUẢN LÝ TÀI LIỆU - DOCUMENT MANAGEMENT
+# HỆ THỐNG QUẢN LÝ TÀI LIỆU - DOCUMENT MANAGEMENT
 
 **Phiên bản:** 1.0  
 **Ngày cập nhật:** Tháng 4 năm 2026  
